@@ -1,2 +1,5 @@
 * [Introduction](https://github.com/HendraAnggrian/compat/wiki/Home)
-* [Content](https://github.com/HendraAnggrian/compat/wiki/Home)
+* [Content](https://github.com/HendraAnggrian/compat/wiki/Content)
+* [Text](https://github.com/HendraAnggrian/compat/wiki/Text)
+* [Util](https://github.com/HendraAnggrian/compat/wiki/Util)
+* [View](https://github.com/HendraAnggrian/compat/wiki/View)
