@@ -17,7 +17,8 @@ try {
     e.printStackTrace();
 }
 ```
-In java, we use `DateFormat` to parse `Date` to `String` and vice-versa.
+
+`DateFormats` automatically creates an instance of `DateFormat` from the pattern and saves it in `WeakHashMap` for reuse.
 ```java
 // Date to String
 Date date = new Date();
