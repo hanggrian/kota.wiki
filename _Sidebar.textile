@@ -1,1 +1,1 @@
-compat-content
+* [Introduction](/Home)
