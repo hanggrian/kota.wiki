@@ -31,7 +31,8 @@ Date date = DateFormats.parse("dd-MM-yyyy", formattedDate);
 
 Numerics
 ========
-Format int `1200` to String `1.2k`.
+Format int `1200` to String `1.2k`, `-5_821` to `-5.8k`, `2_000_000` to `2M`, etc.
+Number input must be in range of long value.
 ```java
 String formatted = Numerics.format(1200);
 ```
