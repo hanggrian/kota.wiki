@@ -31,3 +31,18 @@ Date date = DateFormats.parse("dd-MM-yyyy", formattedDate);
 
 Spans
 =====
+#### `Spans.Builder`
+Equivalent to `SpannableStringBuilder` for API lower than 21.
+```java
+textView.setText(new Spans.Builder()
+    .append("Hello ")
+    .append("World", new ForegroundColorSpan(Color.BLUE))
+    .build());
+```
+
+#### `Spans#format()`
+Equivalent to `String#format()` with span additions to the formatted substring.
+```java
+textView.setText(Spans.format("Hello %s", 
+    Spans.of("World", new ForegroundColorSpan(Color.BLUE))));
+```
