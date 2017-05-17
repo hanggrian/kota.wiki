@@ -13,5 +13,6 @@
   * [[Util|Util]]
     * [[Logs|Util#logs]]
   * [[View|View]]
+    * [[InputMethods|View#inputmethods]]
     * [[ViewGroups|View#viewgroups]]
     * [[Views|View#views]]
