@@ -1,2 +1,5 @@
-compat-content
-==============
+Content
+=======
+
+Configurations
+--------------
