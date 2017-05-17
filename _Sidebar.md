@@ -8,7 +8,7 @@
     * [[Themes|Content#Themes]]
   * [[Text|Text]]
     * [[DateFormats|Text#dateformats]]
-    * [[Spans|Text#spans]]
+    * [[Spans|Text#Spans]]
   * [[Util|Util]]
     * [[Logs|Util#Logs]]
   * [[View|View]]
