@@ -29,6 +29,13 @@ String formattedDate = "17-05-2017";
 Date date = DateFormats.parse("dd-MM-yyyy", formattedDate);
 ```
 
+Numerics
+========
+Format int `1200` to String `1.2k`.
+```java
+String formatted = Numerics.format(1200);
+```
+
 Spans
 =====
 #### `Spans.Builder`
