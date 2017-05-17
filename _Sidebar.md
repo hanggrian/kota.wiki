@@ -1,1 +1,1 @@
-* [Introduction](/Home)
+* [Introduction](https://github.com/HendraAnggrian/compat/wiki/Home)
