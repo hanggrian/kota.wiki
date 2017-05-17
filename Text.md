@@ -29,9 +29,38 @@ String formattedDate = "17-05-2017";
 Date date = DateFormats.parse("dd-MM-yyyy", formattedDate);
 ```
 
-Numerics
-========
-Format int `1200` to String `1.2k`, `-5_821` to `-5.8k`, `2_000_000` to `2M`, etc.
+DecimalFormats
+==============
+In java, we use `DecimalFormat` to parse decimal number to `String` and vice-versa.
+```java
+DecimalFormat format = new DecimalFormat("###,###.##");
+
+// decimal to String
+double decimal = "92000.5";
+String formattedDecimal = format.format(value);
+
+// String to decimal
+String formattedDecimal = "92,000.5";
+Number decimal;
+try {
+    decimal = format.parse(formattedDecimal);
+} catch (ParseException e) {
+    e.printStackTrace();
+}
+```
+
+`DecimalFormats` automatically creates an instance of `DecimalFormat` from the pattern and saves it in `WeakHashMap` for reuse.
+```java
+// decimal to String
+double decimal = "92000.5";
+String formattedDecimal = DecimalFormats.format("###,###.##", decimal);
+
+// String to decimal
+String formattedDecimal = "92,000.5";
+Number decimal = DecimalFormats.parse("###,###.##", formattedDecimal);
+```
+
+It can also pretty print int `1200` to String `1.2k`, `-5_821` to `-5.8k`, `2_000_000` to `2M`, etc.
 Number input must be in range of long value.
 ```java
 String formatted = Numerics.format(1200);
