@@ -1,4 +1,5 @@
-# DateFormat
+DateFormat
+==========
 In java, we use `DateFormat` to parse `Date` to `String` and vice-versa.
 ```java
 DateFormat format = new SimpleDateFormat("dd-MM-yyyy");
@@ -28,4 +29,5 @@ String formattedDate = "17-05-2017";
 Date date = DateFormats.parse("dd-MM-yyyy", formattedDate);
 ```
 
-# Spans
+Spans
+=====
