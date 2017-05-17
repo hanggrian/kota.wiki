@@ -1,16 +1,16 @@
-* [Introduction](https://github.com/HendraAnggrian/compat/wiki/Home)
-* Subprojects 
-  * [Content](https://github.com/HendraAnggrian/compat/wiki/Content)
-    * [Configurations](https://github.com/HendraAnggrian/compat/wiki/Content#Configurations)
-    * [Drawables](https://github.com/HendraAnggrian/compat/wiki/Content#Drawables)
-    * [MimeTypes](https://github.com/HendraAnggrian/compat/wiki/Content#MimeTypes)
-    * [Resources2](https://github.com/HendraAnggrian/compat/wiki/Content#Resources2)
-    * [Themes](https://github.com/HendraAnggrian/compat/wiki/Content#Themes)
-  * [Text](https://github.com/HendraAnggrian/compat/wiki/Text)
-    * [DateFormats](https://github.com/HendraAnggrian/compat/wiki/Text#DateFormats)
-    * [Spans](https://github.com/HendraAnggrian/compat/wiki/Text#Spans)
-  * [Util](https://github.com/HendraAnggrian/compat/wiki/Util)
-    * [Logs](https://github.com/HendraAnggrian/compat/wiki/Util#Logs)
-  * [View](https://github.com/HendraAnggrian/compat/wiki/View)
-    * [ViewGroups](https://github.com/HendraAnggrian/compat/wiki/View#ViewGroups)
-    * [Views](https://github.com/HendraAnggrian/compat/wiki/View#Views)
+* [[Introduction|Home]]
+* Subprojects
+  * [[Content|Content]]
+    * [[Configurations|Content#Configurations]]
+    * [[Drawables|Content#Drawables]]
+    * [[MimeTypes|Content#MimeTypes]]
+    * [[Resources2|Content#Resources2]]
+    * [[Themes|Content#Themes]]
+  * [[Text|Text]]
+    * [[DateFormats|Text#DateFormats]]
+    * [[Spans|Text#Spans]]
+  * [[Util|Util]]
+    * [[Logs|Util#Logs]]
+  * [[View|View]]
+    * [[ViewGroups|View#ViewGroups]]
+    * [[Views|View#Views]]
