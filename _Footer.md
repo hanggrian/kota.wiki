@@ -1,2 +1,3 @@
 Hendra Anggrian
-[email](hendraanggrian@gmail.com) | [website](http://hendraanggrian.com)
+
+[email](mailto://hendraanggrian@gmail.com) | [website](http://hendraanggrian.com)
