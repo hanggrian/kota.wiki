@@ -39,7 +39,7 @@ License
 
 [Kotlin extension functions]: https://kotlinlang.org/docs/reference/extensions.html
 [anko-commons]: https://github.com/Kotlin/anko
-[app]: https://github.com/HendraAnggrian/kota/wiki/app
-[content]: https://github.com/HendraAnggrian/kota/wiki/content
-[text]: https://github.com/HendraAnggrian/kota/wiki/text
-[view]: https://github.com/HendraAnggrian/kota/wiki/view
+[app]: https://github.com/HendraAnggrian/kota/wiki/PackageApp
+[content]: https://github.com/HendraAnggrian/kota/wiki/PackageContent
+[text]: https://github.com/HendraAnggrian/kota/wiki/PackageText
+[view]: https://github.com/HendraAnggrian/kota/wiki/PackageView
