@@ -1,14 +1,16 @@
+Resources, Uri, and others.
+
 Configurations
 ==============
-
-Drawables
-=========
 
 MimeTypes
 =========
 
-Resources2
-==========
+Permissions
+===========
+
+Resources
+=========
 
 Themes
 ======
